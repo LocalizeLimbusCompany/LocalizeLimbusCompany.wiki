@@ -1,0 +1,45 @@
+# [LLC维基主页](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki)
+- [整体策略](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki#整体策略)
+- [使用Paratranz](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki#使用Paratranz)
+- [模组信息](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki#模组信息)
+- [LLC的工作流程](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki#LLC的工作流程)
+# [符号规范](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/符号规范)
+- [标点运用](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/符号规范#标点运用)
+- [理解参数](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/符号规范#理解参数)
+- [理解Json格式](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/符号规范#理解Json格式)
+# [罪人语言风格](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格)
+<details>
+
+- [李箱](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#李箱)
+- [浮士德](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#浮士德)
+- [堂吉诃德](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#堂吉诃德)
+- [良秀](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#良秀)
+- [默尔索](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#默尔索)
+- [鸿潞](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#鸿潞)
+- [希斯克里夫](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#希斯克里夫)
+- [以实玛丽](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#以实玛丽)
+- [罗佳](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#罗佳)
+- [辛克莱](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#辛克莱)
+- [奥提斯](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#奥提斯)
+- [格里高尔](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#格里高尔)
+- [但丁](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#但丁)
+- [维吉里乌斯](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#维吉里乌斯)
+- [卡戎](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/罪人语言风格#卡戎)
+</details>
+
+# [零协命名归档](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档)
+<details>
+
+- [冬柏/山茶](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/%E9%9B%B6%E5%8D%8F%E5%91%BD%E5%90%8D%E5%BD%92%E6%A1%A3#%E5%86%AC%E6%9F%8F%E5%B1%B1%E8%8C%B6)
+- [归田](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#归田)
+- [豆豆帮](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#豆豆帮)
+- [红艳煞](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#红艳煞)
+- [呼吸法](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#呼吸法)
+- [致智慧与苦难](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#致智慧与苦难)
+- [一生炖菜](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#一生炖菜)
+</details>
+
+# [常见问题](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/常见问题)
+# [加入汉化](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/加入汉化)
+- [加入零协汉化组](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/加入汉化#加入零协汉化组)
+- [加入ParaTranz](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/加入汉化#加入ParaTranz)

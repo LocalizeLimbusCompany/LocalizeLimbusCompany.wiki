@@ -31,7 +31,7 @@
 <details>
 
 - [冬柏/山茶](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/%E9%9B%B6%E5%8D%8F%E5%91%BD%E5%90%8D%E5%BD%92%E6%A1%A3#%E5%86%AC%E6%9F%8F%E5%B1%B1%E8%8C%B6)
-- [舍音（归田已弃用）](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#舍音归田已弃用)
+- [司田](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#司田)
 - [豆豆帮](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#豆豆帮)
 - [红艳煞](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#红艳煞)
 - [呼吸法](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#呼吸法)

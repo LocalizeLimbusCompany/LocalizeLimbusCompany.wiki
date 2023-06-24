@@ -37,6 +37,8 @@
 - [呼吸法](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#呼吸法)
 - [致智慧与苦难](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#致智慧与苦难)
 - [一生炖菜](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#一生炖菜)
+- [K公司3级摘除人员](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#K公司3级摘除人员)
+- [朱符](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/零协命名归档#朱符)
 </details>
 
 # [常见问题](https://github.com/LocalizeLimbusCompany/LocalizeLimbusCompany/wiki/常见问题)
